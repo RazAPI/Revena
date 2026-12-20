@@ -20,7 +20,7 @@ local RevenaUserDirectory = CoreGui:FindFirstChild("RobloxGui").Modules.Shell.Co
 do
     local ExecutorName = (getexecutorname and getexecutorname()) or (identifyexecutor and identifyexecutor())
 
-    if ExecutorName ~= "Revena" or RevenaUserDirectory:FindFirstChild("REVENA_MAIN_SCRIPT_DIR") == nil then
+    if ExecutorName ~= "Revena" or RevenaUserDirectory:FindFirstChild("Revena") == nil then
         return "Unsupported Script"
     end
 end
